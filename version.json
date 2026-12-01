@@ -1,23 +1,25 @@
 {
-  "versionCode": 110,
-  "versionName": "0.4.56",
+  "versionCode": 111,
+  "versionName": "0.4.57",
   "changelog": [
-    "Atualizada a conexão do servidor."
+    "Personalize o estilo e a cor da mira nas configurações do launcher.",
+    "Ative o Android Mod Loader (AML) em aparelhos. A opção vem desativada por padrão.",
+    "Importe e gerencie mods de carros na biblioteca Meus carros."
   ],
   "mandatory": false,
   "minSupportedVersionCode": 0,
-  "publishedAt": "2026-11-16T16:52:28Z",
+  "publishedAt": "2026-12-01T23:04:06Z",
   "apks": {
     "armeabi-v7a": {
       "url": "https://github.com/120Domini/LauncherUpdates/releases/download/Att/SanForge.apk",
-      "sha256": "cb63ea00382b69c1e1358f21b45344900bae5b73e1f8c55cbe9b92224eeae127",
-      "sizeBytes": 65819625,
+      "sha256": "6d7d730f4915a6d03f0e309e22ea703e0f8d5f5bf38f4bfe9c34c792ac35407e",
+      "sizeBytes": 66696208,
       "minSdk": 26
     },
     "arm64-v8a": {
       "url": "https://github.com/120Domini/LauncherUpdates/releases/download/Att/SanForge.apk",
-      "sha256": "cb63ea00382b69c1e1358f21b45344900bae5b73e1f8c55cbe9b92224eeae127",
-      "sizeBytes": 65819625,
+      "sha256": "6d7d730f4915a6d03f0e309e22ea703e0f8d5f5bf38f4bfe9c34c792ac35407e",
+      "sizeBytes": 66696208,
       "minSdk": 26
     }
   }
